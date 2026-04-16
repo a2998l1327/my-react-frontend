@@ -6,7 +6,7 @@ function App() {
   const testApi = async () => {
     try {
       // 這裡我們先預留 API 網址，稍後會修改
-      const response = await fetch('你的API網址/api/hello')
+      const response = await fetch('https://my-python-api-6etx.onrender.com/api/hello')
       const data = await response.json()
       setMessage(data.message)
     } catch (error) {
